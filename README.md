@@ -8,6 +8,12 @@ This project is a frontend clone of Spotify's web player, created to practice an
 
 The main focus of this project is to recreate Spotify's user interface using pure HTML and CSS, without using JavaScript or any frontend frameworks.
 
+## 🌐 Live Demo
+
+Check out the deployed project here:
+
+🔗 [Spotify Web Player – Live Demo](https://palakchhajed19.github.io/Spotify-Web-Player-Frontend/)
+
 ## ✨ Features
 
 - **Sidebar Navigation:** Home, Search, and Your Library sections.
